@@ -16,7 +16,7 @@ ga.Start();
 ````
 
 ###How can I define the maximum generation number of the genetic algorithm?
-When the method Start of GeneticAlgorithm is called the GA will run until the current termination be reached.
+When the method Start of GeneticAlgorithm is called, the GA will run until the current termination be reached.
 You can define the termination in the Termination property.
 
 The default termination property is one generation:
