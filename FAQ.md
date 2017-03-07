@@ -1,5 +1,5 @@
 ###How can I change the mutation rate?
-The mutation rate can be changed on MutationProbability property of GeneticSharp class:
+The mutation rate can be changed on MutationProbability property of GeneticAlgorithm class:
 ```csharp
 var ga = new GeneticAlgorithm(population, fitness, selection, crossover, mutation);
 ga.MutationProbability = 0.2f;
