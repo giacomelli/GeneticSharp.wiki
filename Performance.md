@@ -1,4 +1,4 @@
-#Performance tips
+# Performance tips
 * If you need to run a long term GA, use PerformanceGenerationStrategy.
 ```csharp
 population.GenerationStrategy = new PerformanceGenerationStrategy();
@@ -17,7 +17,7 @@ There two ways to keep track of generation on a population:
 > If you need to further evaluation all generations of the GA, use TrackingGenerationStrategy, otherwise use PerformanceGenerationStrategy. By default PerformanceGenerationStrategy will keep only one generation in the Population.Generations list and release all old generation to garbage collector.
   
 
-#LinearTaskExecutor vs SmartThreadPoolTaskExecutor
+# LinearTaskExecutor vs SmartThreadPoolTaskExecutor
 
 If you have a light fitness function, that run very fast, let say about some microseconds or milliseconds, in this case you should use LinearTaskExecutor, because the cost of start threads using SmartThreadPoolTaskExecutor will be greater than time to execute fitness evaluate in a linear fashion.
 
