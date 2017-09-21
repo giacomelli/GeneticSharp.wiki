@@ -6,7 +6,7 @@ population.GenerationStrategy = new PerformanceGenerationStrategy();
 
 * If your chromosomes has any external resource, like a bitmap or a file, remember to dispose those resources.
 
-#Generation strategy
+# Generation strategy
 Population class has a property called GenerationStrategy, this property receive an implementation of IGenerationStrategy interface. The generation strategy is responsible for some key points of generation behavior inside a population and can affect the performance.
 
 There two ways to keep track of generation on a population:
