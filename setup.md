@@ -3,6 +3,9 @@
 # GeneticSharp
 If you are just using the GeneticSharp library, you don't need any setup, just install the [NuGet package](https://www.nuget.org/packages/GeneticSharp/).
 
+# .NET Core SDK
+If you are using the .netstandard2.0 version, remember to install the latest .NET Core SDK from [https://www.microsoft.com/net/download/](https://www.microsoft.com/net/download/)
+
 # GTK# App
 If you download the whole repository and you want to use the sample app GeneticSharp.Runner.GtkApp, you need to install the latest Mono version on your machine: [http://www.mono-project.com/download/stable/](http://www.mono-project.com/download/stable/)
 
