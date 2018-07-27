@@ -1,5 +1,3 @@
-# Setup
-
 # GeneticSharp
 If you are just using the GeneticSharp library, you don't need any setup, just install the [NuGet package](https://www.nuget.org/packages/GeneticSharp/).
 
