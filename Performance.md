@@ -19,6 +19,6 @@ There two ways to keep track of generation on a population:
 
 # LinearTaskExecutor vs SmartThreadPoolTaskExecutor
 
-If you have a light fitness function, that run very fast, let say about some microseconds or milliseconds, in this case you should use LinearTaskExecutor, because the cost of start threads using SmartThreadPoolTaskExecutor will be greater than time to execute fitness evaluate in a linear fashion.
+If you have a light fitness function, that run very fast, let say about some microseconds or milliseconds, in this case you should use LinearTaskExecutor as the GeneticAlgorithm.TaskExecutor because the cost of start threads using ParallelTaskExecutor will be greater than time to execute fitness evaluate in a linear fashion.
 
 If you have a heavy fitness function that run about seconds or minutes, in those cases you really should use SmartThreadPoolTaskExecutor.
