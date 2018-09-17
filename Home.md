@@ -1,4 +1,5 @@
 * [FAQ](FAQ)
+* [Multithreading](multithreading)
 * [Performance](Performance)
 * [Setup](setup)
 * Tutorials
