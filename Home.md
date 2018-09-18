@@ -1,3 +1,5 @@
+![](https://github.com/giacomelli/GeneticSharp/blob/feature/logo/docs/logo/outdoor.png)
+
 * [FAQ](FAQ)
 * [Multithreading](multithreading)
 * [Performance](Performance)
