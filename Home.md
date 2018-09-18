@@ -1,4 +1,4 @@
-![](https://github.com/giacomelli/GeneticSharp/blob/feature/logo/docs/logo/outdoor.png)
+![](https://github.com/giacomelli/GeneticSharp/blob/master/docs/logo/outdoor.png)
 
 * [FAQ](FAQ)
 * [Multithreading](multithreading)
