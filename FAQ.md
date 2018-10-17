@@ -7,9 +7,9 @@ ga.Start();
 ````
 
 ### How can I change the size of the population?
-The Population class allow you to define the minimum and maximum size of population in constructor:
+The Population class allows you to define the minimum and maximum size of a population in the constructor:
 ```csharp
-// The line bellow will create a population that has a min size of 50 chromosomes and a max size of 70 chromosomes.
+// The line below will create a population that has a min size of 50 chromosomes and a max size of 70 chromosomes.
 var population = new Population (50, 70, chromosome);
 var ga = new GeneticAlgorithm(population, fitness, selection, crossover, mutation);
 ga.Start();
