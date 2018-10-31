@@ -8,7 +8,7 @@ You can see the current code quality status of project on our [Sonar Dashboard](
 ## Naming
 We use [Roy Osherove's naming strategy](http://osherove.com/blog/2005/4/3/naming-standards-for-unit-tests.html), it's the following:
 
-`UnitOfWork_StateUnderTest_ExpectedBehavior]`
+`UnitOfWork_StateUnderTest_ExpectedBehavior`
 
 Bellow some real samples from GeneticSharp's unit tests:
 
