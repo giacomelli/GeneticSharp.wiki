@@ -3,7 +3,12 @@ For GeneticSharp we expected 100% of code coverage.
 
 [![Coverage Status](https://sonarcloud.io/api/project_badges/measure?project=GeneticSharp&metric=coverage)](https://sonarcloud.io/dashboard?id=GeneticSharp)
 
-You can see the current code quality status of project on our [Sonar Dashboard](https://sonarcloud.io/dashboard?id=GeneticSharp).
+You can see the current code quality status of the project on our [Sonar Dashboard](https://sonarcloud.io/dashboard?id=GeneticSharp).
+
+## Organization
+Each class should have a corresponding unit test class, for example:
+
+`GeneticSharp.Domain.Chromosomes.Gene` class will have a unit test class called `GeneticSharp.Domain.UnitTests.Chromosomes.GeneTest`.
 
 ## Naming
 We use [Roy Osherove's naming strategy](http://osherove.com/blog/2005/4/3/naming-standards-for-unit-tests.html), it's the following:
