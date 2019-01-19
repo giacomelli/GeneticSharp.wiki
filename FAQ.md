@@ -29,6 +29,8 @@ If you want to run your GA until 100 generations, just set it:
 ga.Termination = new GenerationNumberTermination(100);
 ga.Start();
 ````
+### How can I use NSGA-II or other multi-objective GAs with GeneticSharp?
+GeneticSharp does not support multi-objective GAs and there is no plan for something like this, but feel free to implement it and open a pull request.
 
 ### What is the default mutation probability?
 The default mutation probability is defined in the constant GeneticAlgorithm.DefaultMutationProbability. The current value is 0.1f;
