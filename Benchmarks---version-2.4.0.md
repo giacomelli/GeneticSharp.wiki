@@ -110,3 +110,13 @@ MinIterationCount=15
 | StochasticUniversalSampling |                 4 |  6.442 us | 1.2386 us | 1.4264 us |  2.55 |    0.67 |      1.5259 |           - |           - |              2400 B |
 |               RouletteWheel |                 4 |  7.556 us | 2.2946 us | 2.6425 us |  2.99 |    1.09 |      1.5182 |           - |           - |              2393 B |
 |                  Tournament |                 4 | 12.165 us | 0.5781 us | 0.6658 us |  4.79 |    0.52 |      1.4496 |           - |           - |              2296 B |
+
+# Terminations
+|            Method |      Mean |    Error |   StdDev | Ratio | RatioSD | Gen 0/1k Op | Gen 1/1k Op | Gen 2/1k Op | Allocated Memory/Op |
+|------------------ |----------:|---------:|---------:|------:|--------:|------------:|------------:|------------:|--------------------:|
+|  GenerationNumber |  90.24 us | 13.83 us | 15.37 us |  0.83 |    0.16 |     11.4746 |           - |           - |            17.73 KB |
+|      TimeEvolving | 110.54 us | 13.57 us | 15.08 us |  1.00 |    0.00 |      7.6904 |           - |           - |            11.84 KB |
+|  FitnessThreshold | 153.35 us | 42.43 us | 45.40 us |  1.42 |    0.51 |     18.5547 |           - |           - |            28.54 KB |
+| FitnessStagnation | 185.26 us | 53.34 us | 57.07 us |  1.71 |    0.54 |     20.5078 |           - |           - |            31.62 KB |
+|                Or | 188.36 us | 32.03 us | 32.89 us |  1.76 |    0.41 |      5.1270 |      1.7090 |           - |            17.37 KB |
+|               And | 201.19 us | 42.65 us | 49.12 us |  1.86 |    0.55 |      4.8828 |      1.7090 |           - |            17.37 KB |
