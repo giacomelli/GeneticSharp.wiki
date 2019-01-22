@@ -26,4 +26,4 @@ If you have a heavy fitness function that runs about seconds or minutes, in thos
 # Benchmarks
 Below we have a list of benchmarks that measure many aspects of GeneticSharp, organized by versions.
 
-* [2.4.0](benchmarks-2.4.0)
+* [2.4.0](Benchmarks:-version-2.4.0)
