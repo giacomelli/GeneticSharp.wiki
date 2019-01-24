@@ -24,6 +24,4 @@ If you have a light fitness function, that runs very fast, let say about some mi
 If you have a heavy fitness function that runs about seconds or minutes, in those cases you really should use ParallelTaskExecutor or TplTaskExecutor.
 
 # Benchmarks
-Below we have a list of benchmarks that measure many aspects of GeneticSharp, organized by versions.
-
-* [2.4.0](Benchmarks-version-2.4.0)
+We have a page showing the benchmarks that measure many aspects of GeneticSharp, comparing release versions: [Benchmarks page](https://docs.google.com/spreadsheets/d/e/2PACX-1vT-Qx3yGE8Na0DAlKCcwLYoH52fi85HJcu42nG4YGiNpZ7UXspKQpkpc4Dri5gIoYi2j6P7nihYKuzz/pubhtml).
