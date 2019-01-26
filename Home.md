@@ -5,6 +5,7 @@
 * [Multithreading](multithreading)
 * Operators
    * [Crossovers](crossovers)
+   * [Mutations](mutations)
 * [Performance](Performance)
 * [Setup](setup)
 * Tutorials
