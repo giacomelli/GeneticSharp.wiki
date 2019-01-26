@@ -3,6 +3,8 @@
 * [Contributing](contributing)
 * [FAQ](FAQ)
 * [Multithreading](multithreading)
+* Operators
+   * [Crossovers](crossovers)
 * [Performance](Performance)
 * [Setup](setup)
 * Tutorials
