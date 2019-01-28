@@ -34,3 +34,6 @@ GeneticSharp does not support multi-objective GAs and there is no plan for somet
 
 ### What is the default mutation probability?
 The default mutation probability is defined in the constant GeneticAlgorithm.DefaultMutationProbability. The current value is 0.1f;
+
+### Your question is not here?
+Take a look on the [issues with "question" tag.](https://github.com/giacomelli/GeneticSharp/issues?utf8=%E2%9C%93&q=label%3Aquestion+)
