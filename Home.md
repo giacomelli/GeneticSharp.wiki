@@ -6,6 +6,7 @@
 * Operators
    * [Crossovers](crossovers)
    * [Mutations](mutations)
+   * [Terminations](terminations)
 * [Performance](Performance)
 * [Setup](setup)
 * Tutorials
