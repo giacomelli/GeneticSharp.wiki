@@ -16,3 +16,9 @@ Just open the GeneticSharp.sln solution on Visual Studio for your platform:
 * Windows: Visual Studio 2017
 
 They can be downloaded from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/).
+
+## Libgdiplus
+If you're trying to run the unit tests on Mac/Linus you'll need to install Libgdiplus, otherwise, you can see the error `The type initializer for 'Gdip' threw an exception` while trying to run them.
+ ```shell
+brew install libgdiplus
+```
