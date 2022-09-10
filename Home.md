@@ -8,6 +8,7 @@
    * [Mutations](mutations)
    * [Terminations](terminations)
 * [Performance](Performance)
+* [Randomization](Randomization)
 * [Setup](setup)
 * Tutorials
    * [Function optimization with GeneticSharp](http://diegogiacomelli.com.br/function-optimization-with-geneticsharp/) 
